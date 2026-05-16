@@ -114,10 +114,7 @@ public class MainActivity extends AppCompatActivity {
     public void resetar(View v){
         capturados.clear();
         for (PokemonInfo p : lista) {
-            while(p.getEncontros() > 0){
-                p.registrarEncontro();
-                break;
-            }
+           p.setEncontros(0);
         }
         adapter.notifyDataSetChanged();
     }

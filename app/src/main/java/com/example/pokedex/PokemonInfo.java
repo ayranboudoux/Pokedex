@@ -35,4 +35,8 @@ public class PokemonInfo {
     public void registrarEncontro(){
         encontros++;
     }
+
+    public void setEncontros(int encontros) {
+        this.encontros = encontros;
+    }
 }
